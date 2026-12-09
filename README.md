@@ -29,3 +29,15 @@ Dr Geert De Maere ([pszgd](geert.demaere@nottingham.ac.uk))
 Andy Wallace, Atos Head of Innovation (<Andrew.wallace@atos.net>)
 
 Mike Smith, Atos Chief Technology Officer (<Mike.smith@atos.net>)
+
+## Configuration
+
+Credentials are read from environment variables rather than stored in the code:
+
+| Variable | Used for |
+|---|---|
+| `DJANGO_SECRET_KEY` | Django secret key |
+| `DB_HOST`, `DB_PASSWORD` | MySQL database (web app and simulation scripts) |
+| `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD` | SMTP account for password-reset emails |
+
+For the maps on the user pages, replace `YOUR_GOOGLE_MAPS_API_KEY` in `djangoProject/templates/userHome.html` and `userScheduled.html` with your own Google Maps JavaScript API key.
